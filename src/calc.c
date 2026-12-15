@@ -84,7 +84,7 @@ static void draw(int mx, int my)
     for (i = 0; i < 20; i++) {
         int x = 170 + (i % 4) * 76, y = 76 + (i / 4) * 63;
         int hover = mx >= x && mx < x + 70 && my >= y && my < y + 57;
-        unsigned color = i % 4 == 3 ? 0xf59e0b : i < 3 ? 0x4b5563 : 0x2a2f3a;
+        unsigned color = i % 4 == 3 ? tg_accent() : i < 3 ? 0x4b5563 : 0x2a2f3a;
         tg_round(x, y, 70, 57, 16, hover ? color + 0x161616 : color);
         tg_center(x, y + 9, 70, keys[i], 0xffffff, TG_BIG);
     }

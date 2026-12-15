@@ -57,7 +57,7 @@ static void draw(void)
         if ((i / GW + i % GW) & 1) tg_rect((i % GW) * CELL, 40 + (i / GW) * CELL, CELL, CELL, 0x122019);
     tg_circle(fx * CELL + 10, 40 + fy * CELL + 10, 8, 0xf43f5e);
     for (i = length - 1; i >= 0; i--)
-        tg_round(sx[i] * CELL + 1, 40 + sy[i] * CELL + 1, CELL - 2, CELL - 2, 7, i ? 0x34d399 : 0xa7f3d0);
+        tg_round(sx[i] * CELL + 1, 40 + sy[i] * CELL + 1, CELL - 2, CELL - 2, 7, i ? tg_accent() + 0x203020 : 0xffffff);
     tg_text(16, 10, tg_italian() ? "Punti" : "Score", 0x86a596, TG_SMALL);
     tg_format(length - 4, score);
     tg_text(70, 4, score, 0xffffff, TG_BIG);

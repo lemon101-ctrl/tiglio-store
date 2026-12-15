@@ -53,7 +53,7 @@ static void draw(void)
     for (i = 0; i < 16; i++) {
         int x = 100 + (i % 4) * 112, y = 12 + (i / 4) * 92;
         if (i == pointer) tg_round(x - 4, y - 4, 112, 92, 18, 0xffffff);
-        tg_round(x, y, 104, 84, 14, state[i] ? 0xffffff : 0x6d28d9);
+        tg_round(x, y, 104, 84, 14, state[i] ? 0xffffff : tg_accent());
         if (state[i]) shape(card[i], x + 52, y + 42);
         else tg_center(x, y + 24, 104, "?", 0xc4b5fd, TG_BIG);
     }
@@ -61,7 +61,7 @@ static void draw(void)
     tg_format(moves, text);
     tg_text(14, 36, text, 0xffffff, TG_BIG);
     if (found == 8) {
-        tg_round(170, 160, 300, 80, 20, 0x178a5e);
+        tg_round(170, 160, 300, 80, 20, tg_accent());
         tg_center(170, 180, 300, tg_italian() ? "Hai vinto!" : "You win!", 0xffffff, TG_BIG);
     }
 }

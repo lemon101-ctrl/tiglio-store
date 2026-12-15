@@ -54,7 +54,7 @@ static void draw(void)
         tg_circle(30 + i * 40, 368, 14, colors[i]);
     }
     tg_circle(372, 368, size * 4 + 2, colors[color] == 0xffffff ? 0xc9ced6 : colors[color]);
-    tg_round(420, 350, 96, 36, 18, 0x178a5e);
+    tg_round(420, 350, 96, 36, 18, tg_accent());
     tg_center(420, 358, 96, tg_italian() ? "Salva" : "Save", 0xffffff, TG_SMALL);
     tg_round(524, 350, 96, 36, 18, 0xe4e7eb);
     tg_center(524, 358, 96, tg_italian() ? "Pulisci" : "Clear", 0x111318, TG_SMALL);
