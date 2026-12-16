@@ -14,3 +14,5 @@ calc|2|tool|tig|49173|61249d18a87664bc07550181b6f6e6f585749e27c2dda0281478253cd6
 canvas|2|tool|tig|49173|1eccdcd3afbbc68bdf0861abd42e87899b286427e22be9f8f51ab20899e4f8dc|TIGLIO|Tela|Canvas|Disegna, scegli i colori e salva.|Draw, pick colors and save.
 snake|2|game|tig|48884|177e986659921501f507714ee7f3ef1fa46de55d7faab548afb269b8a6134684|TIGLIO|Serpente|Snake|Mangia e cresci: frecce per girare.|Eat and grow: arrows to turn.
 pairs|2|game|tig|49176|b8c8b57d5e03b0dd0f75d143511fc5dc5b28ad4d6a86363b09cf4d68b4875661|TIGLIO|Coppie|Pairs|Trova le carte uguali.|Find the matching cards.
+music|1|tool|tig|94237|6e0d01f73ad0469142e42cccddcdde93f4afe013db8898bfb943e6f322d78d95|TIGLIO|Tiglio Music|Tiglio Music|Ascolta 18 canzoni ufficiali e componi la tua musica.|Listen to 18 official songs and make your own music.
+publish|1|tool|tig|69660|b65838dee70fa363eef390d5c6e10ce21be3e5398546a058304b940c2fe0e3ae|TIGLIO|Tiglio Pubblica|Tiglio Publish|Prepara le tue canzoni per la pubblicazione ufficiale.|Get your songs ready for official publishing.
