@@ -1,18 +1,18 @@
-bounce|1|game|semi|304|0e742441c3fb29a7339ff4bef979d11879ae42ca132940cb2c69d0b42f98cc25|TIGLIO|Rimbalzo|Bounce|Una pallina che rimbalza.|A bouncing ball.
-catch|1|game|semi|419|aea7e861462d05a35bf0fad033da5f5219e6a4a18fb710f6cd834cf303edf4f1|TIGLIO|Cesto|Basket|Prendi i quadrati che cadono. Tasti a d.|Catch the falling squares. Keys a d.
-counter|1|tool|semi|196|116e21a89be999c13b95970543e991972bd6b2e0a0686123124a6566127b4bb0|TIGLIO|Contatore|Counter|w aumenta, s diminuisce.|w adds, s subtracts.
-dice|1|tool|semi|254|f1a52fa03e7175edb242b4f744ccfbabdc831977bfbe402d5c4c4f937ba1d827|TIGLIO|Dado|Dice|Spazio tira il dado.|Space rolls the die.
-dodge|1|game|semi|446|23a56e591f22c1575956cc8c859e14d518f1457cd1a33ec69dd5ce097555a91c|TIGLIO|Schiva|Dodge|Evita il blocco rosso. Tasti a d.|Avoid the red block. Keys a d.
-fireworks|1|game|semi|287|8e9430dfaee9b609fa8e3f9b4e3a43a5e946961a27fdb4c9ed1add9a979d717b|TIGLIO|Fuochi|Fireworks|Quadrati colorati a caso.|Random colored squares.
-guess|1|game|semi|468|75decd2ba6e8a091036ab4d992d332f9c9891352654825306088e7eaf1835e5e|TIGLIO|Indovina|Guess|Numero da 1 a 99: w s cambia, spazio prova.|Number 1 to 99: w s change, space tries.
-pong|1|game|semi|486|bc4804a682f01a7740fe5626e1f4cd2671f12714175d3a63b75366cf8f3e0703|TIGLIO|Pong|Pong|Tieni in campo la pallina. Tasti a d.|Keep the ball in play. Keys a d.
-reaction|1|game|semi|342|d3dad8092e2e4d774c6e9975ece42632472b8fbbdec08cd403fa4fb2abbb95dd|TIGLIO|Riflessi|Reaction|Premi spazio quando diventa verde.|Press space when it turns green.
-sketch|1|tool|semi|350|0267e78173a87ca6397d45444dcc58f0340cf3ac36bf7d7edfa236e7e9bdf43e|TIGLIO|Matita|Sketch|w a s d disegna, 1-6 colore, spazio pulisce.|w a s d draws, 1-6 color, space clears.
-stopwatch|1|tool|semi|242|a4b5ba9f8c7010d2ff6d244f7458da78a360fe883aea72e990016eb22ff42d37|TIGLIO|Cronometro|Stopwatch|Spazio avvia e ferma, r azzera.|Space starts and stops, r resets.
-trail|1|game|semi|354|0099db4205a60e804bf6ad910ade65a1ab955d08f75913ee9bfa8b552a42740d|TIGLIO|Scia|Trail|Non toccare la tua scia. Tasti w a s d.|Do not touch your trail. Keys w a s d.
-calc|2|tool|tig|49173|61249d18a87664bc07550181b6f6e6f585749e27c2dda0281478253cd6c12422|TIGLIO|Calcolatrice|Calculator|Conti veloci con mouse o tastiera.|Quick sums with mouse or keyboard.
-canvas|2|tool|tig|49173|1eccdcd3afbbc68bdf0861abd42e87899b286427e22be9f8f51ab20899e4f8dc|TIGLIO|Tela|Canvas|Disegna, scegli i colori e salva.|Draw, pick colors and save.
-snake|2|game|tig|48884|177e986659921501f507714ee7f3ef1fa46de55d7faab548afb269b8a6134684|TIGLIO|Serpente|Snake|Mangia e cresci: frecce per girare.|Eat and grow: arrows to turn.
-pairs|2|game|tig|49176|b8c8b57d5e03b0dd0f75d143511fc5dc5b28ad4d6a86363b09cf4d68b4875661|TIGLIO|Coppie|Pairs|Trova le carte uguali.|Find the matching cards.
+bounce|1|game|semi|304|0e742441c3fb29a7339ff4bef979d11879ae42ca132940cb2c69d0b42f98cc25|TIGLIO|Tiglio Rimbalzo|Tiglio Bounce|Una pallina che rimbalza.|A bouncing ball.
+catch|1|game|semi|419|aea7e861462d05a35bf0fad033da5f5219e6a4a18fb710f6cd834cf303edf4f1|TIGLIO|Tiglio Cesto|Tiglio Basket|Prendi i quadrati che cadono. Tasti a d.|Catch the falling squares. Keys a d.
+counter|1|tool|semi|196|116e21a89be999c13b95970543e991972bd6b2e0a0686123124a6566127b4bb0|TIGLIO|Tiglio Contatore|Tiglio Counter|w aumenta, s diminuisce.|w adds, s subtracts.
+dice|1|tool|semi|254|f1a52fa03e7175edb242b4f744ccfbabdc831977bfbe402d5c4c4f937ba1d827|TIGLIO|Tiglio Dado|Tiglio Dice|Spazio tira il dado.|Space rolls the die.
+dodge|1|game|semi|446|23a56e591f22c1575956cc8c859e14d518f1457cd1a33ec69dd5ce097555a91c|TIGLIO|Tiglio Schiva|Tiglio Dodge|Evita il blocco rosso. Tasti a d.|Avoid the red block. Keys a d.
+fireworks|1|game|semi|287|8e9430dfaee9b609fa8e3f9b4e3a43a5e946961a27fdb4c9ed1add9a979d717b|TIGLIO|Tiglio Fuochi|Tiglio Fireworks|Quadrati colorati a caso.|Random colored squares.
+guess|1|game|semi|468|75decd2ba6e8a091036ab4d992d332f9c9891352654825306088e7eaf1835e5e|TIGLIO|Tiglio Indovina|Tiglio Guess|Numero da 1 a 99: w s cambia, spazio prova.|Number 1 to 99: w s change, space tries.
+pong|1|game|semi|486|bc4804a682f01a7740fe5626e1f4cd2671f12714175d3a63b75366cf8f3e0703|TIGLIO|Tiglio Pong|Tiglio Pong|Tieni in campo la pallina. Tasti a d.|Keep the ball in play. Keys a d.
+reaction|1|game|semi|342|d3dad8092e2e4d774c6e9975ece42632472b8fbbdec08cd403fa4fb2abbb95dd|TIGLIO|Tiglio Riflessi|Tiglio Reaction|Premi spazio quando diventa verde.|Press space when it turns green.
+sketch|1|tool|semi|350|0267e78173a87ca6397d45444dcc58f0340cf3ac36bf7d7edfa236e7e9bdf43e|TIGLIO|Tiglio Matita|Tiglio Sketch|w a s d disegna, 1-6 colore, spazio pulisce.|w a s d draws, 1-6 color, space clears.
+stopwatch|1|tool|semi|242|a4b5ba9f8c7010d2ff6d244f7458da78a360fe883aea72e990016eb22ff42d37|TIGLIO|Tiglio Cronometro|Tiglio Stopwatch|Spazio avvia e ferma, r azzera.|Space starts and stops, r resets.
+trail|1|game|semi|354|0099db4205a60e804bf6ad910ade65a1ab955d08f75913ee9bfa8b552a42740d|TIGLIO|Tiglio Scia|Tiglio Trail|Non toccare la tua scia. Tasti w a s d.|Do not touch your trail. Keys w a s d.
+calc|2|tool|tig|49173|61249d18a87664bc07550181b6f6e6f585749e27c2dda0281478253cd6c12422|TIGLIO|Tiglio Calcolatrice|Tiglio Calculator|Conti veloci con mouse o tastiera.|Quick sums with mouse or keyboard.
+canvas|2|tool|tig|49173|1eccdcd3afbbc68bdf0861abd42e87899b286427e22be9f8f51ab20899e4f8dc|TIGLIO|Tiglio Tela|Tiglio Canvas|Disegna, scegli i colori e salva.|Draw, pick colors and save.
+snake|2|game|tig|48884|177e986659921501f507714ee7f3ef1fa46de55d7faab548afb269b8a6134684|TIGLIO|Tiglio Serpente|Tiglio Snake|Mangia e cresci: frecce per girare.|Eat and grow: arrows to turn.
+pairs|2|game|tig|49176|b8c8b57d5e03b0dd0f75d143511fc5dc5b28ad4d6a86363b09cf4d68b4875661|TIGLIO|Tiglio Coppie|Tiglio Pairs|Trova le carte uguali.|Find the matching cards.
 music|1|tool|tig|94237|6e0d01f73ad0469142e42cccddcdde93f4afe013db8898bfb943e6f322d78d95|TIGLIO|Tiglio Music|Tiglio Music|Ascolta 18 canzoni ufficiali e componi la tua musica.|Listen to 18 official songs and make your own music.
 publish|1|tool|tig|69660|b65838dee70fa363eef390d5c6e10ce21be3e5398546a058304b940c2fe0e3ae|TIGLIO|Tiglio Pubblica|Tiglio Publish|Prepara le tue canzoni per la pubblicazione ufficiale.|Get your songs ready for official publishing.
